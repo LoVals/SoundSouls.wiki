@@ -57,20 +57,14 @@ Whenever soundbanks are being built, the GenerateFEV.bat script will execute as 
 generation command, regenerating either one of the soundbone's FEV or all the FEV.
 
 A full generation of all the banks and FEV using the MP3 encoding takes approximately 20 minutes.
-If you were to generate the soundbanks with different settings, baking times might change.
-I am still experimenting with audio memory limit, but some banks can be converted in Wav instead of MP3 for higher quality. The cost is higher RAM usage and potential memory over-usage (I have no clue what the audio memory budget
-is for DS1 – but the current usage seems to be below the limit. So free to experiment)
+_If you were to generate the soundbanks with different settings, baking times might change_.
+_Soundanks tagged f*_s* are streamed from the disk. The encoding format does not matter: free to set the encoding protocol to PCM for those to cut down baking times._
 
-If a large soundbank is set to be streamed from disk, its size should not matter:
-Soundanks tagged f*_s* are streamed from the disk, so free to set the encoding protocol to PCM for those to cut down baking times.
-
-To generate the FEV files via prompt commands, GenerateFEV uses the FEVBuilder, conained within a folder with the same name. Moving the folder might require you to modify the .bat files
-accordingly
-
-Soundsouls will automatically place the soundbanks and FEV files in the "Build" directory
+**Soundsouls will automatically place the soundbanks and FEV files in the "Build" directory**
 
 Once that is done, simply replace all soundbanks and FEV within Dark Souls 1 with the newly
 generated files.
+
 The directory to replace the files in is:
  
 FOR DARKS SOULS PTDE ---> `\\Dark Souls Prepare to Die Edition\DATA\sound`
