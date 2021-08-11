@@ -14,8 +14,7 @@ Soundsouls requires FMOD DESIGNER v 4.28.6 and/or FMOD DESIGNER 4.44
 Sounsdouls only supports Dark Souls Prepare to Die and Remaster, but depending on the version of the game you want to work on you may need different versions of FMOD.
 
 The project contains mass regeneration and sync scripts.
-You could attempt to use the regeneration scripts elsewhere, however I cannot guarantee they 
-would work for different FMOD master projects – you'll likely need to adapt them
+You could attempt to use the regeneration scripts elsewhere, however I cannot guarantee they would work for different FMOD master projects – you'll likely need to adapt them
 
 
 ***
@@ -83,3 +82,12 @@ As a premise: Dark souls 1 audio management is balls!
 * You cannot add extra variations to a Sound Definition nor rename the audio files to whatever you want (exception made for content streamed from the disk (at least in DS PTDE)
 
 To change a sound, replace the sound within both the “banks” folders. Changing event properties can be done from the FMOD project directly.
+
+
+***
+
+
+### SPECIAL THANKS:
+
+Peti 446 for the help on BoneSync
+The ?ServerName? Discord server for their patience with my queries
