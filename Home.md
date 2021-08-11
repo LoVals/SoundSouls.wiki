@@ -78,8 +78,12 @@ FOR DARKS SOULS "REMASTERED" ---> `\\DARK SOULS REMASTERED\sound ---- DSR`
 
 As a premise: Dark souls 1 audio management is balls!
 
-* You can rename sound definitions/folders and add as many categories as you want within SoundSouls
-* You cannot add extra variations to a Sound Definition nor rename the audio files to whatever you want (exception made for content streamed from the disk (at least in DS PTDE)
+When it comes to Dark Souls Prepare to Die Edition:
+* You can rename sound definitions/folders and add as many event categories as you want within SoundSouls.
+* You cannot add extra variations to a Sound Definition nor rename the audio files to whatever you want (exception made for content streamed from the disk
+
+In Dark Souls Remastered however this is not the case
+Files can be renamed and more variations/sound Def can be added
 
 To change a sound, replace the sound within both the “banks” folders. Changing event properties can be done from the FMOD project directly.
 
