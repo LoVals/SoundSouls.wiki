@@ -32,7 +32,7 @@ If you do decide to use the mirror link:
 
 * You will also need to remove the fsb. prefix from all folders and the .wav naming errors from the files (inherited from the original extraction) as well as recreating the original Master project folder structure...
 
-In alternative, you could manually extract the audio files from the game's soundbank using HotPocketRemix's fdp extractor (not included in this package).
+In alternative, you could manually extract the audio files from the game's soundbank using an fsb extractor (not included in this package).
 This will take quite a bunch of time, so I wouldn't recommend it.
 
 Extract the files included in the SoundSouls zip file and copy your soundfile structure within that folder. It's vital that the foder containing your soundfile structure is named: bank
