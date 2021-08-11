@@ -89,5 +89,5 @@ To change a sound, replace the sound within both the “banks” folders. Changi
 
 ### SPECIAL THANKS:
 
-Peti 446 for the help on BoneSync
-The ?ServerName? Discord server for their patience with my queries
+* Peti 446 for the help on BoneSync
+* The ?ServerName? Discord server for their patience with my queries
